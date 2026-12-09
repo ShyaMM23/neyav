@@ -21,5 +21,5 @@ const mediaProxy = (mode) => {
 export default defineConfig(({ mode }) => ({
   plugins: [react(), mediaProxy(mode)],
   build: { sourcemap: false },
-  base: '/neyav/',
+  base: '/',
 }));
